@@ -1,0 +1,6 @@
+{
+	"name": "ObjInfo",
+	"author": "Quin Gillespie <trypsynth@gmail.com>",
+	"version": "2.0.0",
+	"description": "Shows all accessibility information about the focused UI element."
+}
